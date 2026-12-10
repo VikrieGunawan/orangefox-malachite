@@ -1,0 +1,1 @@
+I’m taking a hiatus for a while due to my deep trauma regarding Brick. Feel free to modify my repo, as long as you give me credit. I don’t know when I’ll resume this project, since it’s still not quite stable yet. I’ll be back—maybe in a few months or years. This project will be continued by @FMIUI.
